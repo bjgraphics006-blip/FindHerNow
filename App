@@ -1,7 +1,0 @@
-dashboard
-globals
-layout.tsx
-login
-new-ad
-page.tsx
-signup
