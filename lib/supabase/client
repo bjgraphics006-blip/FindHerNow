@@ -1,0 +1,8 @@
+import { createBrowserClient } from "@supabase/ssr";
+
+export function createClient() {
+  return createBrowserClient(
+    "https://facoxpjqalasvvsxctwo.supabase.co/rest/v1/",
+    "sb_publishable_-Etj8O_ufGfu7lXTNOcoPA_DMq03EKP"
+  );
+}p
